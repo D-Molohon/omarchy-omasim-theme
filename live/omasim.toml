@@ -1,26 +1,26 @@
 # Omasim: settings for this theme's live wallpaper. See https://github.com/D-Molohon/omasim
 
-[0-ocean-grid]
+[0-star-tunnel]
+distance = 30
+height = 0
+
+[1-ocean-grid]
 distance = 20
 height = 60
 orbit = 0.5
 speed = 0.75
 
-[1-dipole-field]
+[2-dipole-field]
 distance = 72
 height = 22
 
-[2-breathing-lattice]
+[3-breathing-lattice]
 distance = 92
 height = 14
 
-[3-fibonacci-pulse]
+[4-fibonacci-pulse]
 distance = 88
 height = 12
-
-[4-star-tunnel]
-distance = 30
-height = 0
 
 [5-hypernova]
 distance = 105
