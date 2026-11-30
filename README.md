@@ -21,10 +21,12 @@ backgrounds. To make it move, install [Omasim](https://github.com/D-Molohon/omas
 give the theme its formations:
 
 ```sh
-sudo pacman -U https://github.com/D-Molohon/omasim/releases/download/v1.0.0/omasim-1.0.0-1-x86_64.pkg.tar.zst
-systemctl --user enable --now omasim
+sudo pacman -U https://github.com/D-Molohon/omasim/releases/download/v1.0.1/omasim-1.0.1-1-x86_64.pkg.tar.zst
 omasim init omasim
 ```
+
+`omasim init` adds the formations, puts Omasim's widget in the bar, makes it the
+screensaver and starts the wallpaper.
 
 See [Omasim's README](https://github.com/D-Molohon/omasim) for the bar widget, the
 screensaver and the settings.
