@@ -40,6 +40,10 @@ screensaver and the settings.
 
 The theme itself carries no code: the formations come with Omasim.
 
+## Notes
+
+This is heavily vibe-coded to be decent for my 11th gen Intel XPS. If you have issues and have Claude troubleshoot it, I'm going to have Claude review the PR lol
+
 ## Licence
 
 MIT, see [LICENSE](LICENSE). The boot logo is Omarchy's wordmark, recoloured as every
