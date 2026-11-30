@@ -24,8 +24,8 @@ the way Omarchy's own themes do. To make it move, install [Omasim](https://githu
 give the theme its formations:
 
 ```sh
-curl -LO https://github.com/D-Molohon/omasim/releases/download/v1.0.5/omasim-1.0.5-1-x86_64.pkg.tar.zst
-sudo pacman -U omasim-1.0.5-1-x86_64.pkg.tar.zst
+curl -LO https://github.com/D-Molohon/omasim/releases/download/v1.0.6/omasim-1.0.6-1-x86_64.pkg.tar.zst
+sudo pacman -U omasim-1.0.6-1-x86_64.pkg.tar.zst
 omasim init omasim
 ```
 
