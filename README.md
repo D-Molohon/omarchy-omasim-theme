@@ -4,8 +4,8 @@
 
 ![Omasim on the desktop](preview.png)
 
-A dark Omarchy theme whose wallpaper is alive: six particle formations (Star Tunnel,
-Ocean Grid, Dipole Field, Breathing Lattice, Fibonacci Pulse and Hypernova) drawn in
+A dark Omarchy theme whose wallpaper is alive: eight particle formations (Star Tunnel,
+Ocean Grid, Dipole Field, Breathing Lattice, Fibonacci Pulse, Hypernova, Conduits and Omarchy) drawn in
 real time by [Omasim](https://github.com/D-Molohon/omasim), with window borders and the
 bar following the colours on screen. The palette comes from the formations: teal, violet,
 magenta, green and a white-hot core on near-black.

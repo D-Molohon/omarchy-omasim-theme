@@ -25,3 +25,12 @@ height = 12
 [5-hypernova]
 distance = 105
 height = 20
+
+[6-conduits]
+distance = 76
+height = 38
+orbit = 6.9
+
+[7-omarchy]
+distance = 56
+height = 6
