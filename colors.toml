@@ -1,0 +1,35 @@
+# Omasim: colours drawn from its six formations (Ocean Grid's teal, Dipole Field's
+# violet, Breathing Lattice's green, Hypernova's magenta and its white-hot core).
+mode = "dark"
+
+accent = "#2ec4c9"
+selection = "#123c44"
+muted = "#3a5560"
+
+background = "#05090c"
+dark_background = "#030608"
+darker_background = "#000000"
+lighter_background = "#0e1a20"
+
+foreground = "#dcecef"
+dark_foreground = "#6a8890"
+light_foreground = "#b6d0d5"
+bright_foreground = "#ffffff"
+
+hyprland_active_border = "rgba(2ec4c9ee) rgba(8a5cf0ee) rgba(e0418cee) 45deg"
+
+red = "#e0418c"
+yellow = "#f5d97a"
+orange = "#f29a4a"
+green = "#3ee88a"
+cyan = "#2ec4c9"
+blue = "#4a8cf5"
+magenta = "#a35cf0"
+brown = "#7a5a3a"
+
+bright_red = "#ff7ab2"
+bright_yellow = "#fff0b0"
+bright_green = "#80f5b4"
+bright_cyan = "#7fe8ec"
+bright_blue = "#8ab6ff"
+bright_magenta = "#c99aff"
