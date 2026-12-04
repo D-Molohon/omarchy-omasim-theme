@@ -34,3 +34,4 @@ orbit = 6.9
 [7-omarchy]
 distance = 56
 height = 6
+jitter = 0.5
